@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ludo Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>🎲 LUDO GAME</h1>
+        <p>Play with your friends!</p>
+    </header>
+    <main>
+        <div class="game-info">
+            <h2 id="turn">Red Player's Turn</h2>
+            <div id="dice" class="dice">🎲</div>
+            <button id="rollBtn" onclick="rollDice()">ROLL DICE</button>
+            <p id="message">Roll the dice to start!</p>
+        </div>
+      <div class="board" id="board"></div>
+    <div class="players">
+            <div class="player red">RED</div>
+            <div class="player green">GREEN</div>
+            <div class="player yellow">YELLOW</div>
+            <div class="player blue">BLUE</div>
+        </div>
+    </main>
+     <script src="script.js"></script>
+</body>
+</html>
